@@ -23,6 +23,7 @@
 - 🌱 Her gün biraz daha iyileştiğim alanlar: **.NET, Rust ve SQL**
 - ✍️ Ara sıra **[multicode.io](https://www.multicode.io)**'da makale yazıyorum
 - 🧰 İki ücretsiz aracım var: **[sifreolusturucu.com](https://www.sifreolusturucu.com)** ve **[arrayhelper.com](https://www.arrayhelper.com)**
+- 🖥️ Windows ve Linux için iki ücretsiz masaüstü uygulaması geliştiriyorum: MOV player **[Atak Viewer](https://www.yavuzyazici.com/tr/mov-player)** ve hızlı bir Redis GUI olan **[Atak Redis Desktop Manager](https://www.yavuzyazici.com/tr/redis-gui)**
 - ⚡ Küçük bir not: bu sayfadaki her animasyon bu repoda duran, elle yazılmış bir SVG. Dış widget yok, takip kodu yok.
 
 ## <a name="h-projects"><img src="./assets/h-projects.svg" width="30" height="30" alt=""></a> Canlıda Çalıştığım Projeler
@@ -78,12 +79,16 @@ Evet. <a href="https://www.sifreolusturucu.com">Şifre Oluşturucu</a> ve <a hre
 
 <p align="right">
   <sub>Yan projeler</sub><br>
+  <a href="https://www.yavuzyazici.com/tr/mov-player"><img src="./assets/side-atak-viewer.svg" height="34" alt="Atak Viewer, MOV player"></a>
+  <a href="https://www.yavuzyazici.com/tr/redis-gui"><img src="./assets/side-atak-redis-desktop-manager.svg" height="34" alt="Atak Redis Desktop Manager, Redis GUI"></a>
   <a href="https://www.arrayhelper.com"><img src="./assets/side-array.svg" height="34" alt="arrayhelper.com"></a>
   <a href="https://www.sifreolusturucu.com"><img src="./assets/side-sifre.svg" height="34" alt="sifreolusturucu.com"></a>
   <a href="https://www.multicode.io"><img src="./assets/side-multicode.svg" height="34" alt="multicode.io"></a>
   <a href="https://maillb.com"><img src="./assets/side-maillb.svg" height="34" alt="maillb.com"></a>
   <a href="https://tldplay.com"><img src="./assets/side-tldplay.svg" height="34" alt="tldplay.com"></a>
   <br>
+  <a href="https://github.com/yavuzyazici/mov-viewer"><img src="./assets/side-repo-mov-viewer.svg" height="34" alt="mov-viewer on GitHub"></a>
+  <a href="https://github.com/atakdomain/AtakRedisDesktopManager"><img src="./assets/side-repo-atak-redis-desktop-manager.svg" height="34" alt="AtakRedisDesktopManager on GitHub"></a>
   <a href="https://github.com/yavuzyazici/arrayHelper"><img src="./assets/side-repo-arrayhelper.svg" height="34" alt="arrayHelper on GitHub"></a>
   <a href="https://github.com/yavuzyazici/Sifre-Olusturucu"><img src="./assets/side-repo-sifre-olusturucu.svg" height="34" alt="Sifre-Olusturucu on GitHub"></a>
   <a href="https://github.com/yavuzyazici/Tools/tree/main/Python/bulk-mail-sender"><img src="./assets/side-repo-bulk-mail-sender.svg" height="34" alt="bulk-mail-sender on GitHub"></a>
